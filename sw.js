@@ -1,5 +1,5 @@
-const CACHE = "trips-vegas2026-v3";
-const SHELL = ["./", "./index.html", "./manifest.json", "./icons/icon-192.png", "./icons/icon-512.png",
+const CACHE = "trips-home-v4";
+const SHELL = ["./", "./index.html", "./vegas-2026/", "./europe-2026/", "./manifest.json", "./icons/icon-192.png", "./icons/icon-512.png",
   "./vendor/leaflet/leaflet.js", "./vendor/leaflet/leaflet.css",
   "./vendor/leaflet/images/marker-icon.png", "./vendor/leaflet/images/marker-icon-2x.png", "./vendor/leaflet/images/marker-shadow.png"];
 

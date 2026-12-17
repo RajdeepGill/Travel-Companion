@@ -1,7 +1,7 @@
 {
   "name": "Travel Companion",
   "short_name": "Trips",
-  "description": "Live trip companion — current trip: Las Vegas, Dec 3–6, 2026",
+  "description": "Trip companion pages — past trips: Las Vegas (Dec 2026), Europe (Aug 2026)",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
